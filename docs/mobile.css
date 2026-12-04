@@ -1,0 +1,52 @@
+/* Shared mobile typography, loaded after all page-specific styles. */
+@media(max-width:640px){
+ :root{--mobile-section:32px;--mobile-gap:24px;--mobile-paragraph:16px;--mobile-heading:12px}
+ body{font-size:18px;line-height:1.5;word-break:normal;overflow-wrap:break-word;hyphens:none}
+ main p,main li{word-spacing:normal;letter-spacing:normal;text-align:start}
+ .shell{width:calc(100% - 36px)}
+ .section{padding-top:var(--mobile-section);padding-bottom:var(--mobile-section)}
+ .section-heading{margin-bottom:var(--mobile-gap)}
+ .section-heading .eyebrow{margin-bottom:var(--mobile-heading)}
+ h1{line-height:1.12;letter-spacing:-.015em}
+ .section h2,.portal .section-heading h2,.research-page .section-heading h2,.kedo-page .section-heading h2{font-size:30px;line-height:1.18;letter-spacing:-.01em}
+ .section h3,.research-page .section h3,.kedo-page .section h3{line-height:1.28;margin-bottom:var(--mobile-heading)}
+ .section .eyebrow{line-height:1.45;letter-spacing:.08em}
+ .section-intro,.hero-lead,.hero-description,.horizons p,.values p,.vision-grid p:not(.eyebrow),.culture-footnote,.profile-reading p,.research-pillars p,.engagement-grid p,.culture-type-description p,.result-guide p,.enps-block p,.kedo-stages p,.kedo-benefits p,.kedo-step p,.kedo-details p,.kedo-details li,.kedo-help p,.kedo-ready li{font-size:18px;line-height:1.5}
+ .hero-lead,.kedo-lead,.research-lead{line-height:1.5}
+ .mission p:not(.eyebrow){margin-top:var(--mobile-paragraph);margin-bottom:var(--mobile-paragraph);line-height:1.5}
+ .vision-grid p:not(.eyebrow),.profile-reading p,.culture-type-description p,.kedo-step p,.kedo-details p{margin-top:0;margin-bottom:var(--mobile-paragraph)}
+ .vision-grid p:last-child,.profile-reading p:last-child,.culture-type-description p:last-child,.kedo-step p:last-child,.kedo-details p:last-child{margin-bottom:0}
+ .research-small,.table-note,.kedo-note,.kedo-ready>p{font-size:14px!important;line-height:1.5}
+ .hr-commitments,.culture-grid,.profile-reading,.result-guide,.research-pillars,.kedo-stages,.kedo-registration,.kedo-help{gap:var(--mobile-gap)}
+ .hr-commitments article,.engagement-grid article,.kedo-benefits article,.kedo-ready,.kedo-help,.research-link,.related-strategy{padding:24px}
+ .research-pillars article,.kedo-stages article{padding-top:24px}
+ .research-topics,.profile-reading,.research-detail,.research-link,.kedo-help,.kedo-note{margin-top:var(--mobile-gap)}
+ .horizons article{padding-top:24px;padding-bottom:24px}
+ .culture-row{padding-top:20px;padding-bottom:20px}
+ .culture-row p{line-height:1.5;gap:8px}
+ .culture-type-description{min-height:0;padding-top:24px;margin-top:24px}
+ .culture-explorer{padding:20px}
+ .research-flow li>span,.document p,.direction-subtitle{line-height:1.45}
+ .kedo-step summary h3,.bet summary h3{margin-bottom:0}
+ .kedo-step summary,.kedo-details summary{padding-top:20px;padding-bottom:20px;line-height:1.4}
+ .kedo-step>div{padding-bottom:24px}
+ .kedo-details>div{padding-bottom:24px}
+ .kedo-reference>h3,.research-detail-static>h3{margin-bottom:16px}
+ .kedo-help>div+div{padding-top:24px}
+ .kedo-help a,.decision-meta dd,.kedo-ready strong{overflow-wrap:anywhere}
+ .decision-content>p{font-size:18px;line-height:1.5;margin-bottom:16px}
+ .decision-meta{line-height:1.5}
+ .bet p{font-size:18px;line-height:1.5;padding-bottom:24px}
+ .secondary-indicators summary{line-height:1.35}
+ .table-scroll{max-width:100%}
+ .pay-years{min-width:0;gap:6px}
+ .pay-years>div{min-width:0;padding-left:6px}
+ .pay-years strong{font-size:23px;line-height:1.3}
+ .culture-type-buttons button{font-size:14px;line-height:1.35;padding:10px 7px;min-width:0}
+ .enps-scale{min-width:0}
+ .enps-scale>div{min-width:0}
+ .enps-scale span{line-height:1.4}
+ .section-nav,.research-nav,.kedo-nav{gap:24px}
+ .section-nav a,.research-nav a,.kedo-nav a{line-height:1.35;min-height:50px}
+ .research-intro h1,.kedo-hero h1{line-height:1.12}
+}

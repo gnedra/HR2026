@@ -1,0 +1,264 @@
+.travel-drawing .drawing-center {
+  font-size: 23px;
+}
+
+.travel-drawing .label-1 {
+  top: auto;
+  bottom: 12px;
+  right: 3%;
+}
+
+.travel-section {
+  --travel-gap: clamp(12px, 1.8vw, 24px);
+}
+
+.travel-comparison,
+.travel-pair,
+.travel-cost {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--travel-gap);
+}
+
+.travel-comparison .info-card:first-child {
+  border-top-color: var(--line);
+}
+
+.travel-route {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--travel-gap);
+  margin: 0 0 36px;
+  padding: 0;
+  list-style: none;
+}
+
+.travel-route li {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  min-width: 0;
+  padding: clamp(14px, 1.5vw, 21px);
+  background: var(--pale);
+  border: 1px solid var(--line);
+}
+
+.travel-route li + li::before {
+  content: "";
+  position: absolute;
+  top: 38px;
+  right: 100%;
+  width: var(--travel-gap);
+  border-top: 2px solid #78b9df;
+}
+
+.travel-number {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--deep);
+  color: #fff;
+  font-weight: 700;
+}
+
+.travel-route h3 {
+  margin: 0;
+  color: var(--deep);
+  font-size: 22px;
+  line-height: 1.16;
+}
+
+.travel-route p {
+  color: #405b6e;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.travel-pair > * {
+  min-width: 0;
+}
+
+.travel-approval {
+  margin: 0 0 20px;
+  padding: 0 0 0 26px;
+}
+
+.travel-approval li {
+  padding: 0 0 12px 4px;
+}
+
+.travel-approval li::marker {
+  color: var(--deep);
+  font-weight: 700;
+}
+
+.travel-panel {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--pale);
+}
+
+.travel-panel-title {
+  display: grid;
+  gap: 4px;
+  padding: 16px 22px;
+  color: #fff;
+  background: var(--deep);
+}
+
+.travel-panel-title span {
+  font-size: 16px;
+}
+
+.travel-panel-title strong {
+  font-size: 24px;
+  line-height: 1.15;
+}
+
+.travel-fields {
+  margin: 0;
+  padding: 4px 22px;
+}
+
+.travel-fields > div {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 6px 16px;
+  padding: 12px 0;
+}
+
+.travel-fields > div + div {
+  border-top: 1px solid var(--line);
+}
+
+.travel-fields dt {
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.travel-fields dd {
+  margin: 0;
+  line-height: 1.35;
+  color: #405b6e;
+}
+
+.travel-norms {
+  margin-top: 32px;
+}
+
+.travel-report-details {
+  display: grid;
+  align-content: start;
+  gap: var(--travel-gap);
+}
+
+.travel-cost {
+  margin-top: 18px;
+}
+
+.travel-cost figure {
+  margin: 0;
+  padding: 24px;
+  border: 1px solid var(--line);
+}
+
+.travel-cost figcaption {
+  margin-bottom: 16px;
+  color: var(--muted);
+}
+
+.travel-cost dl,
+.travel-cost .market-headline {
+  margin: 0;
+}
+
+.travel-cost dt {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  font-size: 20px;
+}
+
+.travel-cost dd {
+  margin: 4px 0 14px;
+}
+
+.travel-cost dd:last-child {
+  margin-bottom: 0;
+}
+
+.travel-cost meter {
+  display: block;
+  width: 100%;
+  height: 16px;
+}
+
+.travel-cost meter::-webkit-meter-optimum-value {
+  background: var(--blue);
+}
+
+.travel-cost meter::-moz-meter-bar {
+  background: var(--blue);
+}
+
+.travel-cost .market-headline {
+  gap: var(--travel-gap);
+}
+
+.travel-cost .market-headline strong {
+  font-size: clamp(31px, 4vw, 46px);
+}
+
+@media (max-width: 960px) {
+  .travel-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .travel-route li {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 5px 14px;
+  }
+
+  .travel-route li + li::before {
+    top: auto;
+    bottom: 100%;
+    left: 31px;
+    width: 0;
+    height: calc(var(--travel-gap) + 2px);
+    border-top: 0;
+    border-left: 2px solid #78b9df;
+  }
+
+  .travel-number {
+    grid-row: span 2;
+  }
+}
+
+@media (max-width: 760px) {
+  .travel-comparison,
+  .travel-pair,
+  .travel-cost {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .travel-drawing .label-2 {
+    left: 3%;
+  }
+}
+
+@media (max-width: 440px) {
+  .travel-fields > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1040px) {
+  .travel-cost .market-headline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
